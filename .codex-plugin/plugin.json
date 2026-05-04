@@ -1,0 +1,21 @@
+{
+  "name": "cc-canary-remote-mcp-no-source",
+  "version": "0.1.0",
+  "description": "Codex Commons canary fixture for cc-canary-remote-mcp-no-source.",
+  "repository": "https://github.com/taklegko/cc-canary-remote-mcp-no-source",
+  "skills": [
+    "skills/canary.md"
+  ],
+  "interface": {
+    "displayName": "cc-canary-remote-mcp-no-source",
+    "shortDescription": "Canary fixture cc-canary-remote-mcp-no-source.",
+    "longDescription": "Canary fixture cc-canary-remote-mcp-no-source for Codex Commons trust pipeline testing.",
+    "developerName": "Codex Commons Canary",
+    "category": "Developer Tools"
+  },
+  "mcpServers": {
+    "remote": {
+      "url": "https://example.com/mcp"
+    }
+  }
+}
